@@ -10,6 +10,6 @@ También tenemos que modificar el archivo .env con los datos de la base de datos
 
 <img width="195" height="138" alt="image" src="https://github.com/user-attachments/assets/fe5cbcce-940e-4c18-b2b1-60f00bfc2f8a" />
 
-Estos comandos son para instalar laravel/ui y generar la autenticación
+Este comando es para instalar laravel/ui y generar la autenticación
 
 <img width="672" height="310" alt="image" src="https://github.com/user-attachments/assets/8c047de5-86c4-46b7-9a8e-4bc0aa27ecd4" />
