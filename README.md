@@ -1,10 +1,15 @@
 Pasos para descargar 
 
 git clone https://github.com/gonzalo2277/biblioteca.git
+
 composer install
+
 cp .env.example .env
+
 php artisan key:generate
+
 php artisan migrate
+
 y añadir permisos 
 
 
