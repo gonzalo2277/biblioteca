@@ -10,8 +10,10 @@ class AdminMiddleware
 {
     public function handle(Request $request, Closure $next): Response
     {
-        if (! $request->user() || $request->user()->role !== 'admin') {
-            abort(403);
+        $user = $request->user();
+
+        if (! $user || $user->role !== 'admin') {
+            abort(403, 'No tienes permiso para acceder a esta página.');
         }
 
         return $next($request);
