@@ -2,18 +2,17 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Autor;
+use App\Models\Libro;
 use Illuminate\View\View;
 
 class AdminController extends Controller
 {
-    public function __construct()
-    {
-        $this->middleware('auth');
-        $this->middleware('admin');
-    }
-
     public function index(): View
     {
-        return view('admin.index');
+        return view('admin.index', [
+            'totalAutores' => Autor::count(),
+            'totalLibros'  => Libro::count(),
+        ]);
     }
 }
